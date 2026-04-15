@@ -1,5 +1,8 @@
 import os
 import streamlit as st
+
+os.environ["DASHSCOPE_API_KEY"] = "sk-a89c251393ea4d6fb6fd24fe78899e9b"
+
 from datetime import datetime
 import time
 from agent.react_agent import ReactAgent
