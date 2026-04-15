@@ -86,7 +86,7 @@
 
 ```bash
 # 1. 克隆项目
-git clone https://github.com/你的用户名/zhijianqiao.git
+git clone https://github.com/SijiaTech/zhijianqiao.git
 cd zhijianqiao
 
 # 2. 安装依赖
